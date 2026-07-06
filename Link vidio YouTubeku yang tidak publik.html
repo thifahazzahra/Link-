@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta "UTF-8">
+    <title>Vidioku Yang Bukan Publik</title>
+    <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: Arial;
+    }
+      body{
+        text-align: center;
+        background: #000;
+        color: #fff;
+        overflow-x: hidden;
+      }
+      nav {
+        position: fixed;
+        width: 100%;
+        padding: 15px;
+        display: flex;
+        justify-content: space-between;
+        background: rgba(0,0,8,0.4);
+        backdrop-filter: blur(10px);
+        z-index: 1000;
+      }
+      nav a {
+        color: #fff;
+        margin: 0 10px;
+        text-decoration: none;
+      }
+      .hero {
+        height: 100vh;
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        background: radial-gradient(circle, #1a1a40, #000);
+        text-align: center;
+      }
+      .glow {
+        font-size: 40px;
+        text-shadow: 0 0 20px #f0f, 0 0 40px #f0f;
+      }
+      .section {
+        padding: 100px 20px;
+      }
+      .card {
+        background: rgba(000,255,255,0.05);
+        padding: 20px;
+        border-radius: 15px;
+        backdrop-filter: blur(10px);
+        transition: 0.3s;
+      }
+     .card:hover {
+       transform: translateY(-10px) scale(1.05);
+     }
+     .reveal {
+       opacity: 0;
+       transform: translateY(50px);
+       transition: 1s;
+      }
+      .reveal.active {
+       opacity: 1;
+       transform: translateY(0);
+      }
+      button {
+       margin-top: 20px;
+       padding: 10px 20px;
+       border: none;
+       border-radius: 20px;
+       background: #50f;
+       color: #fff;
+       cursor: pointer;
+       box-shadow: 0 0 10px #80f;
+      }
+      button:hover {
+       transform: scale(1.1);
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <div>Vidio bukan publik</div>
+      <div>
+        <a href="#home">Rumah</a>
+        <a href="#about">Tentang</a>
+      </div>
+    </nav>
+    <div class="hero" id="home">
+      <h1 class="glow">LINK "TIDAK PUBLIK"</h1>
+      <p>ini punyaku lho ya, bukan punya orang laen🗿</p>
+      <button onclick="scrollToSection()">penyed</button>
+    </div>
+    <div class="section reveal" id="about">
+      <h2>Baca Dulu</h2>
+      <div class="card">
+        Hello ges, inih aku ada vidio ya kalo kamu scroll ke yang paling bawah tuh.<br><br>Izin ketik dulu ya ges<br>
+        Jadi gini, aku kan bikin vidio ya, udah niat gitu. terus tiba² disuruh buat hapus vidionya gitu.<br> karena kalo dihapus kayak nggak kepenak gitu yaudah, aku jadiin "tidak publik" aja <br><br> Kalo kalian mau liat nggak papa, walau rondom sama nggak jelas sih😌<br><br> Selamat tidak menikmati vidionya ya ges, nanti kayaknya bakal tambah lagi deh🗿🙏
+      </div>
+    </div>
+    <div class="section reveal">
+      <h2>ini yak link nya</h2>
+      <div class="card">
+        <h3>
+          <p>
+            Komplikasi Vidio:
+            <a href="https://youtube.com/shorts/bnRn6vwy1wI?si=cPfPOkLntQ2B6QK8" target="_blank">pencet</a>
+          </p>
+          <p>
+            Vidio waktu aku masih pemula:
+            <a href="https://youtube.com/shorts/uLWJxs7e6Yc?si=lf9pR9Vwg9nnrSnY" target="_blank">pencet</a>
+          </p>
+          <p>
+            Rat dance:
+            <a href="https://youtube.com/shorts/I0Z_j99NTUU?si=_P3qQz7icU93hMjq" target="_blank">pencet</a>
+          </p>
+          <p>
+            Dialog monyed🗿😭:
+            <a href="https://youtube.com/shorts/VVvM7568JpU?si=kb1OZvdvMyVmhEGO" target="_blank">pencet noh</a>
+          </p>
+          <p>
+            Indonesia (C)Emas:
+            <a href="https://youtube.com/shorts/ueX2RmFXVZU?si=5OkqzL8V9ZnFIshq" target="_blank">pencet lagi</a>
+          </p>
+        </h3>
+      </div>
+    </div>
+    <script>
+      function scrollToSection() {
+        document.getElementById("about").scrollIntoView({behavior: "smooth"});
+      }
+      window.addEventListener("scroll", () => {document.querySelectorAll(".reveal").forEach(el => {
+        let top = el.getBoundingClientRect().top;
+        if (top < window.innerHeight - 100) {
+          el.classList.add("active");
+        }
+      });
+    });
+    </script>
+  </body>
+</html>
